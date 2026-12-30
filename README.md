@@ -1,18 +1,19 @@
+# Minceraft
+
+<!--
 Trin Wasinger (Idril)
 twasinger at mines dot edu
 
 Guild: Colorado School of Mines of Moria
 
 FP (2025-12-17)
-
-=========================================================================
+-->
 
 # Description
 
 This program renders a 3d cube world game (inspired by Minecraft). It's got collision, procedural generation, fancy lighting, shadows, 
 a daylight cycle, various blocks, particles, sound, and more! The goal is to pick up as many diamonds as possible.
 
-=========================================================================
 
 # Usage
 
@@ -51,7 +52,6 @@ This program also supports console commands for debugging on stdin:
  + `unstuck` - Resets player and diamond positions
  + Secret cheat codes?
 
-=========================================================================
 
 # Compiling
 
@@ -69,7 +69,6 @@ E.g. `./run.sh -DUSE_CURL=True -DUSE_OPENAL=True -DOPTIMIZE=True -- Technoblade`
 
 (You could probably get these options working for Mac or Windows too, but I'm not able to test that...)
 
-=========================================================================
 
 # Bugs, Notes, Etc...
 
@@ -145,7 +144,6 @@ Some additional but not required features:
 + One minor known bug/artifact is that moving too far from the player may cause the different layers (e.g. arm vs sleeve) to start z-fighting. Also,
   lag-spikes may momentarily break collision. Gravity isn't physically accurate, but it still looks and plays fine.
 
-=========================================================================
 
 # Files and Configuration
 
@@ -276,14 +274,14 @@ and is lerped with the next as time goes on.
 
 + Culls the given `"face"`, should be either `"back"` (default if `"face"` is missing) or `"front"`.
 
-=========================================================================
+-------------------------------------------------------------------------
 
 This assignment took an insane amount of time. I have no idea exactly how much but ***MANY*** full days were spent on it.
 
-=========================================================================
+-------------------------------------------------------------------------
 
 # Easer Eggs
-
+```
   (Scroll Down for Hints)
               v
               v
@@ -401,13 +399,13 @@ This assignment took an insane amount of time. I have no idea exactly how much b
               v
               v
               v
-
+```
 + Up in the sky, look! (x2)
 + We do what we must because we can
 + Star based pseudoscience
 + Gradius
 + Other minor stuff hidden in textures and files (probably can't be found in game)
-
+```
   (Scroll Down for Spoilers)
               v
               v
@@ -525,7 +523,7 @@ This assignment took an insane amount of time. I have no idea exactly how much b
               v
               v
               v
-
+```
 + Up in the sky, look! (x2) - Clouds contain "TRIN" and a heart (Note that since the clouds move, these may not always be visible)
 + We do what we must because we can - There's a companion cube under the map near (64,*,64)
 + Star based pseudoscience - During the night, my sun sign, ♎ (Libra), is visible directly overhead (Look for the noticeably larger stars)
