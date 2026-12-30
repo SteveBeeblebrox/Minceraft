@@ -1,4 +1,9 @@
 # Minceraft
+<p>
+ <img width="320" height="320" alt="image" src="https://github.com/user-attachments/assets/1206fdd6-b36a-475c-b924-a45040b87bb0" />
+ <img width="320" height="320" alt="image" src="https://github.com/user-attachments/assets/7b8ee7cb-a717-4d74-ad3b-6f3859dfee08" />
+ <img width="320" height="320" alt="image" src="https://github.com/user-attachments/assets/d26d03e1-3bd5-4639-bb30-dd6e1b938b70" /> 
+</p>
 
 <!--
 Trin Wasinger (Idril)
